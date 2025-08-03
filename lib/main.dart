@@ -24,10 +24,9 @@ class MyHomePage extends StatelessWidget {
       ),
       body: Padding(
         // เพิ่ม Padding รอบ Column
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.all(20),
         child: Column(
-          // mainAxisAlignment: MainAxisAlignment.start,
-          //crossAxisAlignment: CrossAxisAlignment.,
+          mainAxisAlignment: MainAxisAlignment.start,
           children: <Widget>[
             const SizedBox(height: 16),
             Container(
@@ -104,7 +103,7 @@ class MyHomePage extends StatelessWidget {
             const SizedBox(height: 10),
             Text(
               'ประถมศึกษา',
-              textAlign: TextAlign.left,
+              textAlign: TextAlign.center,
               style: GoogleFonts.prompt(
                 fontSize: 20,
                 color: Colors.green.shade800,
@@ -112,7 +111,7 @@ class MyHomePage extends StatelessWidget {
             ),
             Text(
               ' - โรงเรียนเด่นไชยวิทยา ปีการศึกษา 2559',
-              textAlign: TextAlign.left,
+              textAlign: TextAlign.center,
               style: GoogleFonts.prompt(
                 fontSize: 18,
                 color: Colors.green.shade800,
@@ -121,7 +120,7 @@ class MyHomePage extends StatelessWidget {
             const SizedBox(height: 15),
             Text(
               'มัธยมศึกษาตอนต้น',
-              textAlign: TextAlign.left,
+              textAlign: TextAlign.center,
               style: GoogleFonts.prompt(
                 fontSize: 20,
                 color: Colors.orange.shade900,
@@ -138,7 +137,7 @@ class MyHomePage extends StatelessWidget {
             const SizedBox(height: 15),
             Text(
               'มัธยมศึกษาปลาย',
-              textAlign: TextAlign.left,
+              textAlign: TextAlign.center,
               style: GoogleFonts.prompt(
                 fontSize: 20,
                 color: Colors.red.shade900,
