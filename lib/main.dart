@@ -3,7 +3,7 @@ import 'package:google_fonts/google_fonts.dart';
 
 void main() {
   // จุดเริ่มต้นของแอป Flutter
-  runApp(const MyHomePage()); // บอก Flutter ว่าวิดเจ็ตใดคือรากฐานของแอป
+  runApp(MaterialApp(home: MyHomePage()));
 }
 
 class MyHomePage extends StatelessWidget {
@@ -26,7 +26,8 @@ class MyHomePage extends StatelessWidget {
         // เพิ่ม Padding รอบ Column
         padding: const EdgeInsets.all(16),
         child: Column(
-          mainAxisAlignment: MainAxisAlignment.start,
+          // mainAxisAlignment: MainAxisAlignment.start,
+          //crossAxisAlignment: CrossAxisAlignment.,
           children: <Widget>[
             const SizedBox(height: 16),
             Container(
@@ -35,9 +36,9 @@ class MyHomePage extends StatelessWidget {
               ),
               clipBehavior: Clip.hardEdge,
               child: Image.asset(
-                'assets/images/picture.jpg',
+                'assets/images/me.jpg',
                 height: 120,
-                fit: BoxFit.cover,
+                fit: BoxFit.fitHeight,
                 errorBuilder: (context, error, stackTrace) {
                   return const Text(
                     'เกิดข้อผิดพลาดในการโหลด asset',
@@ -83,7 +84,7 @@ class MyHomePage extends StatelessWidget {
               textAlign: TextAlign.center,
               style: GoogleFonts.prompt(fontSize: 20),
             ),
-            const SizedBox(height: 30),
+            const SizedBox(height: 35),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -100,51 +101,51 @@ class MyHomePage extends StatelessWidget {
                 ),
               ],
             ),
-            const SizedBox(height: 5),
+            const SizedBox(height: 10),
             Text(
               'ประถมศึกษา',
-              textAlign: TextAlign.center,
+              textAlign: TextAlign.left,
               style: GoogleFonts.prompt(
                 fontSize: 20,
                 color: Colors.green.shade800,
               ),
             ),
             Text(
-              'โรงเรียนเด่นไชยวิทยา ปีการศึกษา 2559',
-              textAlign: TextAlign.center,
+              ' - โรงเรียนเด่นไชยวิทยา ปีการศึกษา 2559',
+              textAlign: TextAlign.left,
               style: GoogleFonts.prompt(
                 fontSize: 18,
                 color: Colors.green.shade800,
               ),
             ),
-            const SizedBox(height: 10),
+            const SizedBox(height: 15),
             Text(
               'มัธยมศึกษาตอนต้น',
-              textAlign: TextAlign.center,
+              textAlign: TextAlign.left,
               style: GoogleFonts.prompt(
                 fontSize: 20,
                 color: Colors.orange.shade900,
               ),
             ),
             Text(
-              'โรงเรียนเด่นไชยวิทยา ปีการศึกษา 2562',
+              ' - โรงเรียนเด่นไชยวิทยา ปีการศึกษา 2562',
               textAlign: TextAlign.center,
               style: GoogleFonts.prompt(
                 fontSize: 18,
                 color: Colors.orange.shade900,
               ),
             ),
-            const SizedBox(height: 10),
+            const SizedBox(height: 15),
             Text(
               'มัธยมศึกษาปลาย',
-              textAlign: TextAlign.center,
+              textAlign: TextAlign.left,
               style: GoogleFonts.prompt(
                 fontSize: 20,
                 color: Colors.red.shade900,
               ),
             ),
             Text(
-              'โรงเรียนพิริยาลัย ปีการศึกษา 2565',
+              ' - โรงเรียนพิริยาลัย ปีการศึกษา 2565',
               textAlign: TextAlign.center,
               style: GoogleFonts.prompt(
                 fontSize: 18,
